@@ -1,4 +1,4 @@
-# nrd-pihole-blocklist
+# NRD Pihole Blocklist
 
 Turn WHOIS Data Center's daily **newly registered domains (NRD)** feed into a blocklist for Pi-hole, AdGuard Home, or any hosts-file based blocker. Brand-new domains are a common home for phishing and malware.
 

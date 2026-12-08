@@ -8,6 +8,10 @@ Usage:
 """
 import argparse, csv, datetime as dt, io, os, sys, urllib.parse, urllib.request, zipfile
 
+_opener = urllib.request.build_opener()
+_opener.addheaders = [("User-Agent", "wdc-nrd-pihole-blocklist/0.1")]
+urllib.request.install_opener(_opener)
+
 API = "https://api.whoisdatacenter.com/v4/download/nrd"
 
 
